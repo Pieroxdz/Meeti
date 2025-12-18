@@ -1,0 +1,57 @@
+#eventos{
+    padding: 5rem 0;
+}
+
+.eventos-heading{
+    text-align: center;
+    color: var(--gris);
+    margin-top: 0;
+}
+
+.eventos_structure{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+}
+@media (min-width: 768px) {
+    .eventos_structure{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.evento{
+    border: 1px solid var(--grisClaro);
+}
+
+.evento img{
+    width: 100%;
+}
+
+.evento-info{
+    padding: 2rem;
+}
+
+.evento-info p{
+    font-size: 1.4rem;
+}
+
+.evento-info h3{
+    color: var(--gris);
+    margin: 1rem 0;
+}
+
+.evento-info-autor{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.evento-info-autor img{
+    width: 10rem;
+    border-radius: 50%;
+}
+
+.evento-info-autor p:first-of-type{
+    font-weight: 700;
+}

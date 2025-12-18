@@ -1,0 +1,52 @@
+#header{
+    padding: 1.5rem 0;
+}
+
+.header_structure{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+@media (min-width: 768px) {
+    .header_structure{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+@media (min-width: 768px) {
+    .menu{
+        flex-direction: row;
+    }
+}
+/* Para que los a esten alíneados a pesar de un pseudoelemento */
+.menu li a {
+    display: flex;
+    align-items: center;
+    font-size: 1.4rem;
+}
+
+.menu a{
+    cursor: pointer;
+}
+
+.menu a[aria-current="page"]{
+    font-weight: bold;
+    color: var(--primario);
+}
+
+@media (min-width: 768px) {
+    .menu li:first-child a::after {
+        content: "";
+        display: inline-block;
+        height: 4rem;
+        border: 2px solid var(--grisClaro);
+        margin: 0 0 0 2rem;
+    }
+}

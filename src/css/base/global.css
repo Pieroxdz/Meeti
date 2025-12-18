@@ -1,0 +1,114 @@
+:root {
+    /* Fuente */
+    --fuentePrincipal: 'Raleway', sans-serif;
+    --fuenteEncabezados: 'Staatliches', sans-serif;
+
+    /* Colores */
+    --primario: #B8336A;
+    --secundario: #068D9D;
+    --terciario:  #ff8015;
+    --negro: #000;
+    --blanco: #FFFFFF;
+    --gris: #484349;
+    --grisClaro: #F2F2F2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    font-size: 62.5%;/* 1REM = 10px */
+    box-sizing: border-box;
+     scroll-behavior: smooth; /* Navegación suave con anclas */
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: var(--fuentePrincipal);
+    font-size: 1.6rem;
+}
+
+[class*="wrapper"] {
+    width: 95%;
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit; /* Para que herede el font size del body */
+    color: inherit;
+}
+
+h1, h2 {
+    line-height: 1.2;
+    font-family: var(--fuenteEncabezados);
+}
+
+h1 {
+    font-size: 4.4rem;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+
+[class*="heading"] {
+    margin: 2rem 0;
+}
+
+p{
+    line-height: 1.8;
+}
+
+/* El color de texto y background lo ponemos con una clase complementaria */
+.btn{
+    padding: 1.5rem 4rem;
+    font-size: 2rem;
+    font-weight: 400;
+    display: inline-block;
+    font-weight: 700;
+    border: none;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+.btn:hover {
+    background-color: color-mix(in srgb, var(--btn-bg) 90%, black 30%);
+}
+
+@media (min-width: 768px) {
+    .btn{
+        width: auto;
+    }
+}
+

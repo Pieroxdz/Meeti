@@ -1,0 +1,32 @@
+#hero{
+    min-height: calc(100vh - 12.2rem);
+    background-image: url(../../assets/img/hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: var(--blanco);
+}
+
+#hero h1{
+    max-width: 60rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.hero_wrapper {
+    min-height: inherit;
+}
+
+.hero_structure{
+    min-height: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-hero{
+    --btn-bg: var(--terciario);
+    background-color: var(--terciario);
+}

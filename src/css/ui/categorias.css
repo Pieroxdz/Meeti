@@ -1,0 +1,31 @@
+#categorias{
+    padding: 5rem 0;
+    background-color: var(--grisClaro);
+}
+
+.categorias-heading{
+    text-align: center;
+    color: var(--gris);
+    margin-top: 0;
+}
+
+.categorias_structure{
+    margin-top: 5rem;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .categorias_structure{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.categoria p{
+    font-weight: 700;
+    font-size: 2.4rem;
+    text-align: center;
+    margin-block: 2.4rem
+    ;
+}
